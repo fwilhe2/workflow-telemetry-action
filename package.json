@@ -35,7 +35,7 @@
   "dependencies": {
     "@actions/core": "^3.0.1",
     "@actions/github": "^9.1.1",
-    "@octokit/openapi-types": "^29.0.1",
+    "@octokit/openapi-types": "^30.0.0",
     "systeminformation": "^5.33.24"
   },
   "devDependencies": {
